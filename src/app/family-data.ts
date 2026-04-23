@@ -56,14 +56,14 @@ export const FAMILY_DATA = [
     },
     {
         parents: [
-            { name: 'T. Aruna', dob: '1990-07-11' },
-            { name: 'T. Balaraju', dob: '1982-02-16' }
+            { name: 'J. Aruna', dob: '1990-07-11' },
+            { name: 'J. Balaraju', dob: '1982-02-16' }
 
         ],
         marriage: { date: '2009-07-31' },
         kids: [
-            { name: 'T. Shashidhar', dob: '2010-07-22' },
-            { name: 'T. Jaswanth', dob: '2012-08-02' }
+            { name: 'J. Shashidhar', dob: '2010-07-22' },
+            { name: 'J. Jaswanth', dob: '2012-08-02' }
         ]
     },
     {
@@ -101,12 +101,22 @@ export const FAMILY_DATA = [
             { name: 'G. Dheeraj', dob: '2024-12-05' }
         ]
     },
+    {
+        parents: [
+            { name: 'N. Prashanthi', dob: '1991-10-28' },
+            { name: 'N. Praveenkumar', dob: '1982-03-01' }
+        ],
+        marriage: { date: '2012-11-23' },
 
+        kids: [
+            { name: 'N. Saikoushik', dob: '2013-09-16' },
+            { name: 'N. Suryateja', dob: '2016-07-03' }
+        ]
+    },
     {
         parents: [
             { name: 'K. Poojitha', dob: '1993-04-07' },
             { name: 'K. Vijay Kumar', dob: '1991-02-14' }
-
         ],
         marriage: { date: '2017-10-05' },
         kids: [
