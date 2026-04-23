@@ -13,7 +13,7 @@
       <h1>{{ anniversariesToday.length }}</h1>
     </div>
 
-    <div class="card blue" (click)="toggleMembersView()">
+    <div class="card blue">
       <h3>👨‍👩‍👧 Members</h3>
       <h1>{{ totalMembers }}</h1>
     </div>
@@ -90,7 +90,7 @@
         <!-- <div *ngIf="expandedParentIndex === i" class="kids"> -->
         <div class="kids">
           <div *ngFor="let kid of family.kids" class="kid">
-            🧒 {{ kid.name }}
+            🧒 {{ kid.name }} (Born On: {{ kid.dob | date }})
           </div>
 
         </div>
