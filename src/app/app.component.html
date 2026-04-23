@@ -1,0 +1,104 @@
+<div class="dashboard">
+
+  <!-- ===== TOP CARDS ===== -->
+  <div class="cards">
+
+    <div class="card pink">
+      <h3>🎂 Birthdays</h3>
+      <h1>{{ birthdaysToday.length }}</h1>
+    </div>
+
+    <div class="card green">
+      <h3>💍 Anniversaries</h3>
+      <h1>{{ anniversariesToday.length }}</h1>
+    </div>
+
+    <div class="card blue" (click)="toggleMembersView()">
+      <h3>👨‍👩‍👧 Members</h3>
+      <h1>{{ totalMembers }}</h1>
+    </div>
+
+    <div class="card purple">
+      <h3>📅 Upcoming</h3>
+      <h1>{{ upcomingEvents.length }}</h1>
+    </div>
+
+  </div>
+
+  <!-- ===== BIRTHDAYS ===== -->
+  <div class="section" *ngIf="birthdaysToday.length">
+    <h2>🎂 Happy Birthday</h2>
+
+    <div class="list">
+      <div class="item" *ngFor="let person of birthdaysToday">
+        {{ person.name }}
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ANNIVERSARIES ===== -->
+  <div class="section" *ngIf="anniversariesToday.length">
+    <h2>💍 Happy Anniversary</h2>
+
+    <div class="list">
+      <div class="item" *ngFor="let family of anniversariesToday">
+        {{ family.parents[0].name }} & {{ family.parents[1].name }}
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== UPCOMING EVENTS ===== -->
+  <div class="section">
+    <h2>📅 Upcoming Events (7 Days)</h2>
+
+    <div class="list">
+      <div class="item" *ngFor="let event of upcomingEvents">
+        <div>{{ event.title }}</div>
+        <small>{{ event.date | date:'mediumDate' }}</small>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="showFamilies" class="family-section">
+
+    <h2>👨‍👩‍👧 Family Details</h2>
+
+    <div class="family-card" *ngFor="let family of data; let i = index">
+
+      <!-- LEVEL 1 -->
+      <div class="family-header" (click)="toggleFamily(i)">
+        <strong>
+          {{ family.parents[0].name }} & {{ family.parents[1].name }}
+        </strong>
+        <span>{{ getMemberCount(family) }} Members</span>
+      </div>
+
+      <!-- LEVEL 2 -->
+      <div *ngIf="expandedFamilyIndex === i" class="family-body">
+
+        <div class="parent-card" (click)="toggleParents(i)">
+
+          <div>👨 {{ family.parents[0].name }}</div>
+          <div>👩 {{ family.parents[1].name }}</div>
+          <div class="marriage">
+            💍 {{ family.marriage.date | date }}
+          </div>
+
+        </div>
+
+        <!-- LEVEL 3 -->
+        <!-- <div *ngIf="expandedParentIndex === i" class="kids"> -->
+        <div class="kids">
+          <div *ngFor="let kid of family.kids" class="kid">
+            🧒 {{ kid.name }}
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
