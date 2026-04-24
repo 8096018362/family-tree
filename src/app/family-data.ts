@@ -45,13 +45,13 @@ export const FAMILY_DATA = [
     },
     {
         parents: [
-            { name: 'P. Gopal Krishna', dob: '1989-02-04' },
+            { name: 'P. Gopala Krishna', dob: '1989-02-04' },
             { name: 'P. Sangeetha', dob: '1997-02-16' }
         ],
         marriage: { date: '2013-11-20' },
         kids: [
             { name: 'P. Randhir', dob: '2023-07-10' },
-            { name: 'P. Viswasi', dob: '2024-10-05' }
+            { name: 'P. Viswasri', dob: '2024-10-05' }
         ]
     },
     {
