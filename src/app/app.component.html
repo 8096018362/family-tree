@@ -3,15 +3,15 @@
   <!-- ===== TOP CARDS ===== -->
   <div class="cards">
 
-    <div class="card pink">
+    <!-- <div class="card pink">
       <h3>🎂 Birthdays</h3>
       <h1>{{ birthdaysToday.length }}</h1>
-    </div>
+    </div> -->
 
-    <div class="card green">
+    <!-- <div class="card green">
       <h3>💍 Anniversaries</h3>
       <h1>{{ anniversariesToday.length }}</h1>
-    </div>
+    </div> -->
 
     <div class="card blue">
       <h3>👨‍👩‍👧 Members</h3>
@@ -26,7 +26,7 @@
   </div>
 
   <!-- ===== BIRTHDAYS ===== -->
-  <div class="section" *ngIf="birthdaysToday.length">
+  <!-- <div class="section" *ngIf="birthdaysToday.length">
     <h2>🎂 Happy Birthday</h2>
 
     <div class="list">
@@ -34,10 +34,10 @@
         {{ person.name }}
       </div>
     </div>
-  </div>
+  </div> -->
 
   <!-- ===== ANNIVERSARIES ===== -->
-  <div class="section" *ngIf="anniversariesToday.length">
+  <!-- <div class="section" *ngIf="anniversariesToday.length">
     <h2>💍 Happy Anniversary</h2>
 
     <div class="list">
@@ -45,11 +45,11 @@
         {{ family.parents[0].name }} & {{ family.parents[1].name }}
       </div>
     </div>
-  </div>
+  </div> -->
 
   <!-- ===== UPCOMING EVENTS ===== -->
   <div class="section">
-    <h2>📅 Upcoming Events (7 Days)</h2>
+    <h2>📅 Upcoming Events (in next 15 Days)</h2>
 
     <div class="list">
       <div class="item" *ngFor="let event of upcomingEvents">
@@ -68,7 +68,9 @@
       <!-- LEVEL 1 -->
       <div class="family-header" (click)="toggleFamily(i)">
         <strong>
-          {{ family.parents[0].name }} & {{ family.parents[1].name }}
+          {{ family.parents[0].name
+          }} & {{ family.parents[1].name }}
+
         </strong>
         <span>{{ getMemberCount(family) }} Members</span>
       </div>
@@ -78,10 +80,13 @@
 
         <div class="parent-card" (click)="toggleParents(i)">
 
-          <!-- <div>👨 {{ family.parents[0].name }}</div>
-          <div>👩 {{ family.parents[1].name }}</div> -->
+          <div>👨 {{ family.parents[0].name }} - {{family.parents[0].dob | date }} ({{ getAge(family.parents[0].dob) }}
+            yrs) </div>
+          <div>👩 {{ family.parents[1].name }} - {{family.parents[1].dob | date }} ({{ getAge(family.parents[1].dob) }}
+            yrs)</div>
           <div class="marriage">
-            💍 {{ family.marriage.date | date }}
+            💍 {{ family.marriage.date | date }} -
+            {{ getAnniversaryYears(family.marriage.date) }} yrs completed
           </div>
 
         </div>
@@ -90,7 +95,8 @@
         <!-- <div *ngIf="expandedParentIndex === i" class="kids"> -->
         <div class="kids">
           <div *ngFor="let kid of family.kids" class="kid">
-            🧒 {{ kid.name }} (Born On: {{ kid.dob | date }})
+            🧒 {{ kid.name }} - {{kid.dob | date }}
+            ({{ getAge(kid.dob) }} yrs)
           </div>
 
         </div>

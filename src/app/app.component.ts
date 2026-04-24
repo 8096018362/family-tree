@@ -84,7 +84,7 @@ export class AppComponent implements OnInit {
     const diff =
       (eventDate.getTime() - today.getTime()) / (1000 * 3600 * 24);
 
-    if (diff >= 0 && diff <= 7) {
+    if (diff >= 0 && diff <= 15) {
       this.upcomingEvents.push({ title, date: eventDate });
     }
   }
@@ -112,5 +112,41 @@ export class AppComponent implements OnInit {
 
   getMemberCount(family: any) {
     return family.parents.length + family.kids.length;
+  }
+
+  getAge(dob: string): number {
+    const birthDate = new Date(dob);
+    const today = new Date();
+
+    let age = today.getFullYear() - birthDate.getFullYear();
+
+    const monthDiff = today.getMonth() - birthDate.getMonth();
+
+    if (
+      monthDiff < 0 ||
+      (monthDiff === 0 && today.getDate() < birthDate.getDate())
+    ) {
+      age--;
+    }
+
+    return age;
+  }
+
+  getAnniversaryYears(date: string): number {
+    const marriageDate = new Date(date);
+    const today = new Date();
+
+    let years = today.getFullYear() - marriageDate.getFullYear();
+
+    const monthDiff = today.getMonth() - marriageDate.getMonth();
+
+    if (
+      monthDiff < 0 ||
+      (monthDiff === 0 && today.getDate() < marriageDate.getDate())
+    ) {
+      years--;
+    }
+
+    return years;
   }
 }
