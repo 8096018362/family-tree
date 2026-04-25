@@ -156,6 +156,34 @@
     /* light green */
 }
 
+
+.image-card {
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    .image-title {
+        color: white;
+        font-size: 22px;
+        font-weight: 600;
+        text-align: center;
+
+        background: rgba(0, 0, 0, 0.5);
+        /* overlay effect */
+        padding: 10px 15px;
+        border-radius: 10px;
+    }
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* ========================= */
 /* 📱 TABLET */
 /* ========================= */
