@@ -99,7 +99,7 @@ export const FAMILY_DATA = [
     {
         parents: [
             { name: 'C. Ranjith Kumar', dob: '1988-11-11' },
-            { name: 'C. Madhulatha', dob: '1990-12-15' }
+            { name: 'C. Madhulatha(bagi)', dob: '1990-12-15' }
         ],
         marriage: { date: '2013-02-14' },
         kids: [
