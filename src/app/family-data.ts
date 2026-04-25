@@ -85,17 +85,7 @@ export const FAMILY_DATA = [
             { name: 'G.Rakshitha', dob: '2017-10-20' }
         ]
     },
-    {
-        parents: [
-            { name: 'G. Harinath', dob: '1988-12-25' },
-            { name: 'G. Janaki', dob: '1994-09-15' }
-        ],
-        marriage: { date: '2018-05-09' },
-        kids: [
-            { name: 'G. Aadhya', dob: '2020-11-29' },
-            { name: 'G. Pranathi', dob: '2023-10-27' }
-        ]
-    },
+
     {
         parents: [
             { name: 'C. Ranjith Kumar', dob: '1988-11-11' },
@@ -105,6 +95,17 @@ export const FAMILY_DATA = [
         kids: [
             { name: 'C. Rishitha', dob: '2016-01-11' },
             { name: 'C. Vikhyath', dob: '2019-09-04' }
+        ]
+    },
+    {
+        parents: [
+            { name: 'G. Harinath', dob: '1988-12-25' },
+            { name: 'G. Janaki', dob: '1994-09-15' }
+        ],
+        marriage: { date: '2018-05-09' },
+        kids: [
+            { name: 'G. Aadhya', dob: '2020-11-29' },
+            { name: 'G. Pranathi', dob: '2023-10-27' }
         ]
     },
     {
