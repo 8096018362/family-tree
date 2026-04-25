@@ -51,11 +51,22 @@
   <div class="section">
     <h2>📅 Upcoming Events (in next 15 Days)</h2>
 
-    <div class="list">
-      <div class="item" *ngFor="let event of upcomingEvents">
-        <div>{{ event.title }}</div>
-        <small>{{ event.date | date:'mediumDate' }}</small>
+    <div class="event-grid">
+      <div class="event-card" *ngFor="let event of upcomingEvents" [ngClass]="event.type">
+
+        <div class="icon">
+          {{ event.type === 'birthday' ? '🎂' : '💍' }}
+        </div>
+
+        <div class="details">
+          <div class="title">{{ event.title }}</div>
+          <div class="date">
+            {{ event.date | date:'mediumDate' }}
+          </div>
+        </div>
+
       </div>
+
     </div>
   </div>
 

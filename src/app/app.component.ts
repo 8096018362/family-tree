@@ -50,7 +50,7 @@ export class AppComponent implements OnInit {
           this.birthdaysToday.push(member);
         }
 
-        this.addUpcomingEvent(member.name + "'s Birthday", dob);
+        this.addUpcomingEvent(member.name + "'s Birthday", dob, "birthday");
       });
 
       // Anniversary
@@ -62,7 +62,8 @@ export class AppComponent implements OnInit {
 
       this.addUpcomingEvent(
         `${family.parents[0].name} & ${family.parents[1].name} Anniversary`,
-        marriageDate
+        marriageDate,
+        "anniversary"
       );
 
     });
@@ -72,7 +73,22 @@ export class AppComponent implements OnInit {
     return `${date.getMonth()}-${date.getDate()}`;
   }
 
-  addUpcomingEvent(title: string, date: Date) {
+  addUpcomingEvent(title: string, date: Date, type: 'birthday' | 'anniversary') {
+    // const today = new Date();
+
+    // const eventDate = new Date(
+    //   today.getFullYear(),
+    //   date.getMonth(),
+    //   date.getDate()
+    // );
+
+    // const diff =
+    //   (eventDate.getTime() - today.getTime()) / (1000 * 3600 * 24);
+
+    // if (diff >= 0 && diff <= 15) {
+    //   this.upcomingEvents.push({ title, date: eventDate });
+    // }
+
     const today = new Date();
 
     const eventDate = new Date(
@@ -85,8 +101,13 @@ export class AppComponent implements OnInit {
       (eventDate.getTime() - today.getTime()) / (1000 * 3600 * 24);
 
     if (diff >= 0 && diff <= 15) {
-      this.upcomingEvents.push({ title, date: eventDate });
+      this.upcomingEvents.push({
+        title,
+        date: eventDate,
+        type
+      });
     }
+
   }
 
   showFamilies = true; // 👈 control visibility

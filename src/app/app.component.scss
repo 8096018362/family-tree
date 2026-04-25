@@ -110,6 +110,70 @@
     border-bottom: 1px solid #ddd;
 }
 
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.event-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 12px;
+    color: #333;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ICON */
+.icon {
+    font-size: 24px;
+}
+
+/* TEXT */
+.title {
+    font-weight: 600;
+}
+
+.date {
+    font-size: 13px;
+    color: #555;
+}
+
+/* 🎂 Birthday */
+.birthday {
+    background: #ffe4e6;
+    /* light pink */
+}
+
+/* 💍 Anniversary */
+.anniversary {
+    background: #dcfce7;
+    /* light green */
+}
+
+/* ========================= */
+/* 📱 TABLET */
+/* ========================= */
+@media (max-width: 992px) {
+    .event-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========================= */
+/* 📱 MOBILE */
+/* ========================= */
+@media (max-width: 600px) {
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* MOBILE */
 @media (max-width: 600px) {
     .family-header {
