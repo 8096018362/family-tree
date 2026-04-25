@@ -44,8 +44,9 @@ export const FAMILY_DATA = [
 
     {
         parents: [
-            { name: 'T. Mallesh', dob: '1966-06-04' },
             { name: 'T. Umadevi', dob: '1972-08-30' }
+            ,
+            { name: 'T. Mallesh', dob: '1966-06-04' },
         ],
         marriage: { date: '1987-05-08' },
         kids: []
@@ -54,8 +55,9 @@ export const FAMILY_DATA = [
 
     {
         parents: [
+            { name: 'V. Sujatha', dob: '1974-01-01' },
             { name: 'V. Bhaskar', dob: '1967-02-22' },
-            { name: 'V. Sujatha', dob: '1974-01-01' }
+
         ],
         marriage: { date: '1989-11-11' },
         kids: []
