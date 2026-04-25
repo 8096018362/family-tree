@@ -154,18 +154,6 @@ export const FAMILY_DATA = [
         ]
     },
 
-
-    {
-        parents: [
-            { name: 'G. Shiva Kumar', dob: '1992-02-17' },
-            { name: 'G. Lakshmi', dob: '2001-08-03' }
-        ],
-        marriage: { date: '2020-12-23' },
-        kids: [
-            { name: 'G. Devansh', dob: '2022-09-05' },
-            { name: 'G. Dheeraj', dob: '2024-12-05' }
-        ]
-    },
     {
         parents: [
             { name: 'N. Prashanthi', dob: '1991-10-28' },
@@ -178,6 +166,19 @@ export const FAMILY_DATA = [
             { name: 'N. Suryateja', dob: '2016-07-03' }
         ]
     },
+
+    {
+        parents: [
+            { name: 'G. Shiva Kumar', dob: '1992-02-17' },
+            { name: 'G. Lakshmi', dob: '2001-08-03' }
+        ],
+        marriage: { date: '2020-12-23' },
+        kids: [
+            { name: 'G. Devansh', dob: '2022-09-05' },
+            { name: 'G. Dheeraj', dob: '2024-12-05' }
+        ]
+    },
+
     {
         parents: [
             { name: 'K. Poojitha', dob: '1993-04-07' },
