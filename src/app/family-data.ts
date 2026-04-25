@@ -1,4 +1,66 @@
 export const FAMILY_DATA = [
+
+
+    {
+        parents: [
+            {
+                name: 'P.Gopal', dob: ' 01-01-1936'
+            },
+            {
+                name: 'P.Kalavathamma', dob: ' 01-01-1946'
+            }
+        ],
+        marriage: { date: '1963-01-01' },
+        kids: []
+    },
+
+    {
+        parents: [
+            { name: 'P. Venkatesh', dob: '1964-09-11' },
+            { name: 'P. Sridevi', dob: '1969-05-02' }
+        ],
+        marriage: { date: '1988-02-07' },
+        kids: []
+    },
+    {
+        parents: [
+            { name: 'C. Bhagya Laxmi', dob: '1962-01-01' },
+            { name: 'C. Kubera Swamy', dob: '1959-01-01' },
+        ],
+        marriage: { date: '1982-02-26' },
+        kids: []
+    },
+
+    {
+        parents: [
+            { name: 'G. Andalamma', dob: '1971-01-01' },
+            { name: 'G. Rambaskar', dob: '1961-01-01' },
+        ],
+        marriage: { date: '1984-02-15' },
+        kids: []
+
+    },
+
+
+    {
+        parents: [
+            { name: 'T. Mallesh', dob: '1966-06-04' },
+            { name: 'T. Umadevi', dob: '1972-08-30' }
+        ],
+        marriage: { date: '1987-05-08' },
+        kids: []
+    },
+
+
+    {
+        parents: [
+            { name: 'V. Bhaskar', dob: '1967-02-22' },
+            { name: 'V. Sujatha', dob: '1974-01-01' }
+        ],
+        marriage: { date: '1989-11-11' },
+        kids: []
+    },
+
     {
         parents: [
             { name: 'C. Raghavendra', dob: '1984-11-22' },
